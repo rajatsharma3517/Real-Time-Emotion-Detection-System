@@ -11,7 +11,7 @@ model = tf.keras.models.load_model(r'C:\Users\harkr\OneDrive\Documents\PYTHON PR
 file = cv2.data.haarcascades + 'haarcascade_frontalface_default.xml'  
 face_cascade = cv2.CascadeClassifier(file)  
 
-# Feature Extraction Function - This prepares grayscale face images for model prediction.
+# Feature Extraction Function - This prepares grayscale face images for the model prediction.
 def extract_feature(image):  
     image = cv2.resize(image, (48, 48))  
     feature = np.array(image, dtype=np.float32)  
